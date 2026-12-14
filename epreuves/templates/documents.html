@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block corps %}
+<ul><li><a href="/documents/lire?nom=reglement.txt">reglement.txt</a></li>
+<li><a href="/documents/lire?nom=horaires.txt">horaires.txt</a></li></ul>
+{% if contenu %}<pre>{{ contenu }}</pre>{% endif %}
+{% endblock %}

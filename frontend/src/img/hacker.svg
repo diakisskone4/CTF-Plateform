@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="78%" r="55%">
+      <stop offset="0" stop-color="#00ff9c" stop-opacity=".45"/>
+      <stop offset=".55" stop-color="#00ff9c" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#00ff9c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="corps" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12201b"/>
+      <stop offset="1" stop-color="#060b09"/>
+    </linearGradient>
+    <linearGradient id="bord" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00ff9c" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#00ff9c" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity=".7"/>
+    </linearGradient>
+    <linearGradient id="visage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset=".62" stop-color="#020604"/>
+      <stop offset="1" stop-color="#0c3d2a"/>
+    </linearGradient>
+    <linearGradient id="capot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2e28"/>
+      <stop offset="1" stop-color="#0a1411"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="330" rx="200" ry="150" fill="url(#halo)"/>
+  <!-- capuche et épaules -->
+  <path d="M200 48C138 48 102 100 100 166c-2 50 12 90 34 114C94 295 58 322 42 420h316c-16-98-52-125-92-140 22-24 36-64 34-114-2-66-38-118-100-118z"
+        fill="url(#corps)" stroke="url(#bord)" stroke-width="2.5"/>
+  <path d="M200 70c-46 0-74 40-76 92" fill="none" stroke="#00ff9c" stroke-opacity=".25" stroke-width="2"/>
+  <!-- visage dans l'ombre, éclairé par l'écran -->
+  <path d="M200 104c-36 0-57 36-57 78 0 46 24 82 57 82s57-36 57-82c0-42-21-78-57-78z" fill="url(#visage)"/>
+  <g fill="#00ff9c">
+    <rect x="172" y="176" width="16" height="3" rx="1.5" opacity=".85"/>
+    <rect x="212" y="176" width="16" height="3" rx="1.5" opacity=".85"/>
+  </g>
+  <g stroke="#00ff9c" stroke-width="1.6" stroke-linecap="round" opacity=".35">
+    <path d="M168 226h22M196 226h36M172 236h40M218 236h12M176 246h18M200 246h24"/>
+  </g>
+  <!-- cordons de la capuche -->
+  <path d="M176 268v42M224 268v42" stroke="#1f3a31" stroke-width="3" stroke-linecap="round"/>
+  <!-- portable vu de dos -->
+  <path d="M96 318h208l14 102H82z" fill="url(#capot)" stroke="#00ff9c" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M100 318h200" stroke="#00ff9c" stroke-width="3" stroke-linecap="round"/>
+  <g transform="translate(200 370)" fill="none" stroke="#00ff9c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <path d="M-20-12-34 0l14 12M20-12 34 0 20 12M8-18-8 18"/>
+  </g>
+</svg>

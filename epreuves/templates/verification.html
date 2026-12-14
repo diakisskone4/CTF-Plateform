@@ -1,0 +1,18 @@
+{% extends "base.html" %}{% block corps %}
+<p>Entrez le mot de passe pour accéder à la zone protégée.</p>
+<p class="message" id="refus" hidden>Mot de passe incorrect.</p>
+<form id="formulaire"><label>Mot de passe<input id="mdp" type="password" autocomplete="off"></label><button>Entrer</button></form>
+<script>
+// Vérification rapide, sans déranger le serveur.
+const k = {{ codes | tojson }};
+document.getElementById('formulaire').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const mdp = document.getElementById('mdp').value;
+  if (mdp === String.fromCharCode(...k).split('').reverse().join('')) {
+    location.href = '/verification/coffre?mdp=' + encodeURIComponent(mdp);
+  } else {
+    document.getElementById('refus').hidden = false;
+  }
+});
+</script>
+{% endblock %}

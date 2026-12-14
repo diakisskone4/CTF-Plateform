@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block corps %}
+<p>Votre rôle : <strong>{{ role }}</strong></p>
+{% if flag %}<p class="message">{{ flag }}</p>{% else %}<p>Le contenu de cette page est réservé au rôle « admin ».</p>{% endif %}
+{% endblock %}

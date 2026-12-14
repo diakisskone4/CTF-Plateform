@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ titre }}</title>
+<style>
+body{font:17px/1.6 "Segoe UI",system-ui,sans-serif;max-width:38rem;margin:3rem auto;padding:0 1.25rem;color:#101b33;background:#fff}
+h1{line-height:1.2}
+a{color:#0a4ea8}
+input,button{font:inherit;padding:.5rem .7rem;margin:.25rem 0 .9rem;border:1px solid #6b7a94;border-radius:4px}
+input{display:block;width:100%;box-sizing:border-box}
+button{background:#0a2a5e;color:#fff;border-color:#0a2a5e;cursor:pointer}
+pre,.message{background:#eaf0f7;padding:.8rem 1rem;border-radius:4px;white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<h1>{{ titre }}</h1>
+{% block corps %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block corps %}
+{% if numero %}
+<p>Client : {{ client }}</p><p>Objet : {{ objet }}</p><p>Montant : {{ montant }} €</p>
+<p><a href="/factures/">Retour à mes factures</a></p>
+{% else %}
+<p>Vous avez une facture : <a href="/factures/1042">facture 1042</a></p>
+{% endif %}
+{% endblock %}

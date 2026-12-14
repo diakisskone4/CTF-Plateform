@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block corps %}
+<p>Votre solde : <strong>10 €</strong></p>
+{% if message %}<p class="message">{{ message }}</p>{% endif %}
+{% for code, (nom, prix) in articles.items() %}
+<form method="post">
+<input type="hidden" name="article" value="{{ code }}">
+<input type="hidden" name="prix" value="{{ prix }}">
+<p><strong>{{ nom }}</strong> : {{ prix }} € <button>Acheter</button></p>
+</form>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block corps %}
+<p>Empreinte trouvée dans la fuite de données :</p><pre>{{ empreinte }}</pre>
+{% if message %}<p class="message">{{ message }}</p>{% endif %}
+<form method="post"><label>Mot de passe du coffre<input name="mdp" type="text" autocomplete="off"></label><button>Ouvrir le coffre</button></form>
+{% endblock %}

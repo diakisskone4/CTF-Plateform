@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block corps %}
+{% if message %}<p class="message">{{ message }}</p>{% endif %}
+{% if requete %}<p>Requête exécutée :</p><pre>{{ requete }}</pre>{% endif %}
+<form method="post">
+<label>Identifiant<input name="identifiant" autocomplete="off"></label>
+<label>Mot de passe<input name="mdp" type="password" autocomplete="off"></label>
+<button>Se connecter</button></form>
+{% endblock %}

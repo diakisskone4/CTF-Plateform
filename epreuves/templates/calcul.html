@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block corps %}
+{% if message %}<p class="message">{{ message }}</p>{% endif %}
+<p>Combien font :</p><pre id="calcul">{{ calcul }}</pre>
+<p>Répondez en moins de 2 secondes, en ajoutant <code>?r=votre_reponse</code> à l'adresse de cette page.</p>
+<form><label>Réponse<input name="r" autocomplete="off"></label><button>Répondre</button></form>
+{% endblock %}
